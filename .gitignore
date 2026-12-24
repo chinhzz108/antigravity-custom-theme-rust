@@ -7,6 +7,10 @@ daemon.log
 daemon.pid
 theme_config.json
 theme_config.json.tmp
+quota_accounts.json
+quota_accounts.json.tmp
+zalo_bot.json
+zalo_bot.json.tmp
 silent-start.vbs
 
 # OS junk
